@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iced Coffee - Coffee Chapters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="title-section">
+        <img src="coffee logo.png" alt="Coffee Chapters Logo" class="logo">
+        <span class="title">Coffee Chapters</span>
+      </div>
+      <div class="sub-text">
+        <p>Refreshing Iced Coffee Drinks</p>
+        <p>Served cold with milk, syrups, and rich flavors.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="Coffee.html">Iced/Hot Coffee</a>
+    <a href="icednoncoffee.html">Iced Non-Coffee</a>
+    <a href="cake.html">Cake</a>
+    <a href="pasta.html">Pasta</a>
+    <a href="pastries.html">Pastries</a>
+    <a href="breakfast.html">All-Day Breakfast</a>
+    <a href="deals.html">Promos</a>
+  </nav>
+  <div class="menu-bg">
+    <img src="1000012364.jpg" alt="Iced Coffee Menu"
+  </div>
+  <script>
+document.body.classList.add('fade');
+window.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => document.body.classList.add('show'), 10);
+});
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    if (link.target !== '_blank' && link.href && link.origin === location.origin) {
+      e.preventDefault();
+      document.body.classList.remove('show');
+      setTimeout(() => { window.location = link.href; }, 500);
+    }
+  });
+});
+</script>
+</body>
+</html>
